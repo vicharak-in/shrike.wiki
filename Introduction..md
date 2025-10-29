@@ -14,7 +14,7 @@
 
        - Computers back then were nowhere near as powerful as they are today, so only basic verifications could be done with simple programs. To overcome this, the industry started developing creative ways to check whether a design actually worked, using **Programmable Logic Arrays (PAL, PLA, GAL)**. There were no standard versions of these devices yet — it was somewhat like the AI hardware landscape today, with many companies developing various mechanisms. That’s when **FPGAs** came into the spotlight.
 
-      - The concept of an FPGA was a huge breakthrough in the ASIC prototyping and digital design industry — a masterstroke that accelerated the entire field by several folds. The idea itself remains highly fascinating even today.
+      - The concept of an FPGA was a huge breakthrough in the ASIC prototyping and digital design industry - a masterstroke that accelerated the entire field by several folds. The idea itself remains highly fascinating even today.
 
 
   
